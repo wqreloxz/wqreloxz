@@ -1,11 +1,11 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Alexandr%20Kebikov&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Architect%20of%20Digital%20Experiments&descSize=20&descColor=8ec5fc&font=JetBrains+Mono" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Wqreloxz%20Btwv&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Architect%20of%20Digital%20Experiments&descSize=20&descColor=8ec5fc&font=JetBrains+Mono" />
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8EC5FC&center=true&vCenter=true&multiline=true&repeat=false&width=680&height=86&lines=FullStack+%C3%97+AI+%C3%97+DevTools+%C3%97+Product;30%2B+repos+%C2%B7+1M%2B+lines+of+code;Building+things+that+actually+work" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8EC5FC&center=true&vCenter=true&multiline=true&repeat=false&width=680&height=86&lines=Linux+%C3%97+AI+%C3%97+DevTools+%C3%97+Programs;30%2B+repos+%C2%B7+1M%2B+lines+of+code;Building+things+that+actually+work" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -50,7 +50,7 @@
 
 <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KebiLab&theme=tokyonight" alt="GitHub Stats" />
 &nbsp;
-<img height="180em" src="https://streak-stats.demolab.com/?user=KebiLab&theme=tokyonight&hide_border=true&background=0d1117&ring=8ec5fc&fire=8ec5fc&currStreakLabel=8ec5fc" alt="GitHub Streak" />
+<img height="180em" src="https://streak-stats.demolab.com/?user=wqreloxz&theme=tokyonight&hide_border=true&background=0d1117&ring=8ec5fc&fire=8ec5fc&currStreakLabel=8ec5fc" alt="GitHub Streak" />
 
 </div>
 
@@ -58,9 +58,9 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KebiLab&theme=tokyonight&layout=compact" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wqreloxz&theme=tokyonight&layout=compact" alt="Top Languages" />
 &nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KebiLab&theme=tokyonight&layout=compact" alt="Most Commit Language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wqrelox&theme=tokyonight&layout=compact" alt="Most Commit Language" />
 
 </div>
 
@@ -68,7 +68,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KebiLab&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=8ec5fc&line=8ec5fc&point=ffffff" alt="Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=wqreloxz&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=8ec5fc&line=8ec5fc&point=ffffff" alt="Activity Graph" />
 
 </div>
 
@@ -93,19 +93,19 @@
       <td>Самый масштабный проект.Вкдючает в себя современные технологии в мире линукса</td>
     </tr>
     <tr>
-      <td><b>Atlas</b> &nbsp;<sub>private</sub></td>
+      <td><b>Atlas</b> &nbsp;<sub>development</sub></td>
       <td align="right"><code>305K</code></td>
       <td>Python</td>
       <td>Пакетный ии агент со сценариями и собственными моделями,также с авто обучением и работой с системой.Аккуратный дизайн в виде динамического острова.</td>
     </tr>
     <tr>
-      <td><b>Droply</b> &nbsp;<sub>private</sub></td>
+      <td><b>Droply</b> &nbsp;<sub>development</sub></td>
       <td align="right"><code>262K</code></td>
       <td>TypeScript · html,css</td>
       <td>Совместный проект с другом,визуальный конструктор сайтов,с анимациями,кнопками и вставками кода.</td>
     </tr>
     <tr>
-      <td><b>Lampotory</b> &nbsp;<sub>private</sub> &nbsp;<sub><i>ex-Cadence</i></sub></td>
+      <td><b>Lampotory</b> &nbsp;<sub>development</sub> &nbsp;<sub><i>ex-Cadence</i></sub></td>
       <td align="right"><code>204K</code></td>
       <td>TypeScript</td>
       <td>Кроссплатформенная и бесплатная физическая лаборотория для уроков физики.</td>
