@@ -15,30 +15,23 @@
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/wqreloxz">github.com/wqreloxz</a>
   &nbsp;&middot;&nbsp;
-  <i>like to create useful utils</i>
+  <i>ml engineer and llms articles writer</i>
 </p>
 
 </div>
 
 ---
 
-### Обо мне
-Программировать начал на python,но после перешел на более низкоуровневые языки программирования.Сейчас активно создаю утилиты для разработчиков,а также простых пользователей пк.С 2023 года сижу на линуксе и создаю свой дистрибутив.На данный момент занят созданием сетевых утилит и выпуском обновления дистрибутива,скоро планирую запуск пакетного ИИ агента!
+### about me
+Programming for 2.5 years on python and Rust,have projects in ml (ai agent, library for ml classic, dataset creating programm etc.) create reverse enginnering programm and other desktop apps
 
 ---
 
-### Стек
+### Stack
 
 <div align="center">
 
-<a><img src="https://skillicons.dev/icons?i=rust,python,c++,c,fastapi,django,mysql,kubernetes,docker,git,github,vscode,linux,bash&perline=8" /></a>
-
-</div>
-
-<div align="center">
-
-Что создаю ? Утилиты для разработчиков такие как:веб репозиторий,линеный гит,пакетник,дистрибутив.Для простых пользователей:
-физическую лабороторию,ии агента.
+<a><img src="https://skillicons.dev/icons?i=rust,python,c++,fastapi,django,mysql,kubernetes,docker,git,github,vscode,linux,bash &perline=8" /></a>
 
 </div>
 
@@ -60,7 +53,7 @@
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wqreloxz&theme=tokyonight&layout=compact" alt="Top Languages" />
 &nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wqrelox&theme=tokyonight&layout=compact" alt="Most Commit Language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wqreloxz&theme=tokyonight&layout=compact" alt="Most Commit Language" />
 
 </div>
 
@@ -74,57 +67,69 @@
 
 ---
 
-#### Главные системы
+#### General projects
 
 <table>
   <thead>
     <tr>
-      <th align="left">Проект</th>
-      <th align="right">Объём</th>
-      <th align="left">Стек</th>
-      <th align="left">Кратко</th>
+      <th align="left">Project</th>
+      <th align="right">Volume</th>
+      <th align="left">Stack</th>
+      <th align="left">About</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><b>OriginUI - дистрибутив линукса</b> &nbsp;<sub>private</sub></td>
-      <td align="right"><code>521K</code></td>
-      <td>с++,rust</td>
-      <td>Самый масштабный проект.Вкдючает в себя современные технологии в мире линукса</td>
+      <td><b>Origin Linux</b> &nbsp;<sub>Development</sub></td>
+      <td align="right"><code>100Th+ </code></td>
+      <td>с++,rust,python,bash</td>
+      <td>Linux distribution based on Debian with OriginUI include user friendly and working from box also stability </td>
     </tr>
     <tr>
-      <td><b>Atlas</b> &nbsp;<sub>development</sub></td>
-      <td align="right"><code>305K</code></td>
+      <td><b>DuckLLM</b> &nbsp;<sub>Beta</sub></td>
+      <td align="right"><code>50 Thousands</code></td>
       <td>Python</td>
-      <td>Пакетный ии агент со сценариями и собственными моделями,также с авто обучением и работой с системой.Аккуратный дизайн в виде динамического острова.</td>
+      <td>Local ai agent which can work with system, DuckLLM:fast,simple, with new tecnologies .</td>
     </tr>
     <tr>
-      <td><b>Droply</b> &nbsp;<sub>development</sub></td>
-      <td align="right"><code>262K</code></td>
+      <td><b>Klick</b> &nbsp;<sub>development</sub></td>
+      <td align="right"><code>19 Thousand</code></td>
       <td>TypeScript · html,css</td>
-      <td>Совместный проект с другом,визуальный конструктор сайтов,с анимациями,кнопками и вставками кода.</td>
+      <td>voice ai assistant which work with system and your mcps.</td>
     </tr>
     <tr>
-      <td><b>Lampotory</b> &nbsp;<sub>development</sub> &nbsp;<sub><i>ex-Cadence</i></sub></td>
-      <td align="right"><code>204K</code></td>
-      <td>TypeScript</td>
-      <td>Кроссплатформенная и бесплатная физическая лаборотория для уроков физики.</td>
+      <td><b>Lampotory</b> &nbsp;<sub>release</sub> &nbsp;<sub><i>ex-Cadence</i></sub></td>
+      <td align="right"><code>3 Thousand </code></td>
+      <td>GDscript</td>
+      <td>Crossplatform and free virtual laborotory for physics.</td>
+    </tr>
+     <tr>
+      <td><b>ML package</b> &nbsp;<sub>Development/Beta</sub> &nbsp;<sub><i>ex-Cadence</i></sub></td>
+      <td align="right"><code>5-7 thousands </code></td>
+      <td>Python, Rust</td>
+      <td>Ferrum - Library for training llm on rust focused on speed and lightness.Dataforge - programm for creating datasets from files and training llm on these datasets.</td>
+    </tr>
+     <tr>
+      <td><b>Localis</b> &nbsp;<sub>Beta</sub> &nbsp;<sub><i>ex-Cadence</i></sub></td>
+      <td align="right"><code>3 thousand </code></td>
+      <td>Typescript</td>
+      <td>Localis is a private AI workspace for developers — audit code, generate tests, plan safe fixes, and ship with confidence, locally first.</td>
     </tr>
   </tbody>
 </table>
 
-### Сейчас в фокусе
+### Focus on
 
--создаю обновление для дистрибутива
--разрабатываю ии агента
--создаю общий продукт с другом
--пишу утилиты
+-Localis
+-DuckLLM
+-Klick
+-ML package
 
 ---
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=wqreloxzb&label=profile+views&color=0e75b6&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=wqreloxz&label=profile+views&color=0e75b6&style=flat-square" alt="Profile views" />
 &nbsp;
 <img src="https://img.shields.io/github/stars/wqreloxz?logo=github&style=flat-square&color=0e75b6" alt="Total stars" />
 &nbsp;
