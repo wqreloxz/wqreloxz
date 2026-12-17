@@ -1,6 +1,3 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Wqreloxz%20Btwv&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Architect%20of%20Digital%20Experiments&descSize=20&descColor=8ec5fc&font=JetBrains+Mono" />
 
 <br/>
 
