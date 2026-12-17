@@ -1,8 +1,11 @@
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Wqreloxz%20&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Architect%20of%20Digital%20Experiments&descSize=20&descColor=8ec5fc&font=JetBrains+Mono" />
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8EC5FC&center=true&vCenter=true&multiline=true&repeat=false&width=680&height=86&lines=Linux+%C3%97+AI+%C3%97+DevTools+%C3%97+Programs;30%2B+repos+%C2%B7+1M%2B+lines+of+code;Building+things+that+actually+work" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8EC5FC&center=true&vCenter=true&multiline=true&repeat=false&width=680&height=86&lines=Linux+%C3%97+ML+%C3%97+DevTools+%C3%97+Programms;30%20+repos+%C2%B7+1M%1M+lines+of+code;Building+things+that+actually+work" alt="Typing SVG" />
 </a>
 
 <br/><br/>
